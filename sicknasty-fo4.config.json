@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "repo": "KCisSICKnasty/mod-description-workbench",
+  "upstream": "ifBars/mod-description-workbench",
+  "author": "kcissicknasty",
+  "suite": "SICKnasty Suite",
+  "release_output_root": "F:\\Claude\\Claude outputs",
+  "active_mods": [
+    "FCOMiC",
+    "PALADIN",
+    "Radhorses",
+    "Bad Blood",
+    "Cohesion",
+    "Coyote-Tobacco-Chew"
+  ]
+}
